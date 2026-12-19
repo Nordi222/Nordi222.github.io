@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Тёплые игры — разработка игр и приложений для мобильных устройств</title>
+  <meta name="description" content="Тёплые игры — разработка игр и приложений для мобильных устройств: спокойные головоломки без регистрации и без таймеров, с крупным удобным интерфейсом.">
+  <style>
+    :root { --bg:#fbf6ee; --card:#ffffff; --text:#2b2420; --muted:#5d524a; --accent:#b4492f; --soft:#f3e6d6; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text);
+      font:18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+    header { background:var(--accent); color:#fff; }
+    .wrap { max-width:820px; margin:0 auto; padding:0 20px; }
+    header .wrap { padding-top:44px; padding-bottom:44px; }
+    .brand { font-size:20px; font-weight:600; letter-spacing:.02em; opacity:.95; margin:0 0 10px; }
+    h1 { font-size:34px; line-height:1.25; margin:0 0 14px; }
+    .lead { font-size:20px; margin:0; max-width:36em; opacity:.95; }
+    main .wrap { padding-top:12px; padding-bottom:56px; }
+    h2 { font-size:26px; margin:40px 0 14px; }
+    p { margin:0 0 12px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:14px; }
+    .card { background:var(--card); border-radius:16px; padding:20px 22px;
+      box-shadow:0 2px 10px rgba(80,50,20,.08); }
+    .card h3 { margin:0 0 6px; font-size:20px; }
+    .card p { margin:0; color:var(--muted); }
+    .soon { display:inline-block; font-size:15px; font-weight:500; color:var(--accent);
+      border:1px solid var(--accent); border-radius:999px; padding:0 10px; margin-left:6px; vertical-align:2px; }
+    .list { list-style:none; padding:0; margin:0; }
+    .list li { background:var(--soft); border-radius:12px; padding:12px 16px; margin:8px 0; }
+    .list b { display:block; }
+    footer { border-top:1px solid #e6d8c6; color:var(--muted); font-size:16px; }
+    footer .wrap { padding-top:20px; padding-bottom:28px; }
+    @media (max-width:480px) { h1 { font-size:28px; } .lead { font-size:18px; } }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="brand">Тёплые игры</p>
+    <h1>Разработка игр и приложений для мобильных устройств</h1>
+    <p class="lead">Мы создаём спокойные и понятные игры для смартфонов и планшетов: их можно
+      открыть на пару минут в любой момент дня и получить удовольствие от каждого хода.</p>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <h2>О нас</h2>
+    <p>«Тёплые игры» — независимая студия, которая разрабатывает казуальные игры-головоломки
+      и мобильные приложения. Мы делаем их для взрослых людей, которые играют короткими сессиями,
+      ценят своё время и не любят навязчивых механик.</p>
+    <p>Каждую игру мы проектируем, рисуем, озвучиваем и тестируем сами: графика, звуки и уровни
+      созданы специально для наших проектов.</p>
+
+    <h2>Наши игры</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Ай да узор <span class="soon">скоро</span></h3>
+        <p>Складывайте фигуры на поле, украшенном мотивами народных росписей, и собирайте целые линии.</p>
+      </div>
+      <div class="card">
+        <h3>Ягодка к ягодке <span class="soon">скоро</span></h3>
+        <p>Пасьянс из крупных плиток с ягодами, грибами и цветами. Находите пары и очищайте поле.</p>
+      </div>
+      <div class="card">
+        <h3>Варенька <span class="soon">скоро</span></h3>
+        <p>Разливайте варенье по банкам, чтобы в каждой был один сорт, и заполняйте полки кладовой.</p>
+      </div>
+    </div>
+
+    <h2>Наши принципы</h2>
+    <ul class="list">
+      <li><b>Сразу в игру</b>Без регистрации и без долгих заставок: первый ход можно сделать через несколько секунд после запуска.</li>
+      <li><b>Удобно для глаз и рук</b>Крупный текст и кнопки, высокий контраст, режим «Крупнее» и управление одной рукой.</li>
+      <li><b>Без давления</b>Нет таймеров и «жизней», проигрыш не наказывает и сразу предлагает продолжить.</li>
+      <li><b>Честная сложность</b>Каждый уровень проверяется программой и гарантированно имеет решение.</li>
+      <li><b>Бережно к игроку</b>Реклама не появляется при запуске и посреди хода, а награду за просмотр игрок выбирает сам.</li>
+      <li><b>Прогресс не теряется</b>Игра сохраняется после каждого хода, а каждый день ждёт новая задача, одинаковая для всех.</li>
+    </ul>
+
+    <h2>Платформы</h2>
+    <p>Наши игры разрабатываются для смартфонов и планшетов на Android и для веб-платформ.
+      Они работают на устройствах с Android 8.0 и новее, в том числе без подключения к интернету.</p>
+
+    <h2>Конфиденциальность</h2>
+    <p>Мы не требуем регистрации и не запрашиваем имя, телефон или адрес. Политика
+      конфиденциальности каждой игры публикуется на этом сайте вместе с её выходом: в ней
+      перечислено, какие данные обрабатываются, зачем, как долго хранятся и как их удалить.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Тёплые игры. Разработка игр и приложений для мобильных устройств.</div>
+</footer>
+</body>
+</html>
